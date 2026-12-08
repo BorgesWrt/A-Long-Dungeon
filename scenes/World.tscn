@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://dq4o1efulc4mj"]
+
+[ext_resource type="PackedScene" uid="uid://tg6lorg514pu" path="res://assets/locations/Train_Location.glb" id="1_kqs1s"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_yf5fn"]
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_kqs1s"]
+data = PackedVector3Array(1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, 1, -1, 0, -1, 1, 0, -1)
+
+[node name="World" type="Node3D" unique_id=1033896222]
+
+[node name="Train_Location" parent="." unique_id=1399651906 instance=ExtResource("1_kqs1s")]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Train_Location" unique_id=863169270]
+mesh = SubResource("PlaneMesh_yf5fn")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Train_Location/MeshInstance3D" unique_id=525741278]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Train_Location/MeshInstance3D/StaticBody3D" unique_id=797538698]
+shape = SubResource("ConcavePolygonShape3D_kqs1s")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=705952745]
+transform = Transform3D(-0.71778286, -0.68937165, 0.09774715, 0.14297262, -0.008535197, 0.98968995, -0.6814299, 0.72435755, 0.1046877, 31.749338, 151.97601, 35.146187)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=858314781]
+transform = Transform3D(0.0763049, 0, 0.99708456, 0, 1, 0, -0.99708456, 0, 0.0763049, 0, 0.94742954, 0)

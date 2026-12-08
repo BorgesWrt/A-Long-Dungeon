@@ -1,0 +1,10 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Local documentation and verification
+[Rr][Ee][Aa][Dd][Mm][Ee]*
+*.bak
+*.log
+mage_arena/verify.gd
+mage_arena/verify.gd.uid

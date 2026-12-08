@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bhy530iyvcirv"]
+
+[ext_resource type="PackedScene" uid="uid://bs2n358nnjr1n" path="res://assets/characters/Salvin-model.glb" id="1_p0vlq"]
+[ext_resource type="PackedScene" uid="uid://cohltfixadqqa" path="res://assets/weapons/Posoh-maga.glb" id="2_v6fml"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_g4v7s"]
+radius = 0.33251953
+
+[node name="Node3D" type="CharacterBody3D" unique_id=1283691350]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1800700066]
+transform = Transform3D(1, 0, 0, 0, 0.62091327, 0, 0, 0, 1, 0, 0.58, 0.009870768)
+shape = SubResource("CapsuleShape3D_g4v7s")
+
+[node name="Model" type="Node3D" parent="." unique_id=180147260]
+
+[node name="Salvin-model" parent="Model" unique_id=1577842510 instance=ExtResource("1_p0vlq")]
+
+[node name="StaffHolder" type="BoneAttachment3D" parent="Model" unique_id=198339174]
+
+[node name="Posoh-maga" parent="Model/StaffHolder" unique_id=1447786147 instance=ExtResource("2_v6fml")]
+transform = Transform3D(0.020731365, 0.9998013, 0, -1.0397933, 0.019934006, 0, 0, 0, 0.985, -0.22553855, 0.3521989, 0.96946687)
